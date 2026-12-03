@@ -1,0 +1,43 @@
+:root{
+  --bg:#ecebe4; --surface:#f9f7f6; --ink:#111011; --line:#dedbd3;
+  --ok:#1c6b4a; --warn:#9a6712; --bad:#a33030;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:80px 28px 120px}
+header{margin-bottom:64px}
+.kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.55}
+h1{font-size:clamp(44px,8vw,76px);font-weight:300;letter-spacing:-.045em;line-height:1.02;margin:22px 0 18px}
+.sub{font-size:19px;line-height:1.6;font-weight:300;max-width:620px;opacity:.72;margin:0}
+.hero{display:flex;gap:48px;align-items:center;padding:44px 0 56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:64px}
+.big{font-size:clamp(90px,17vw,168px);font-weight:200;letter-spacing:-.07em;line-height:.85;white-space:nowrap}
+.big small{font-size:.32em;letter-spacing:-.02em;opacity:.5;margin-left:6px}
+.hero-copy strong{font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.hero-copy p{font-size:16px;line-height:1.65;opacity:.7;margin:12px 0 0;max-width:380px}
+section{margin-bottom:64px}
+h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin:0 0 24px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1px;background:var(--line)}
+.card{background:var(--surface);padding:22px 20px}
+.card .label{font-size:12px;letter-spacing:.06em;opacity:.6;text-transform:uppercase}
+.card .val{font-size:32px;font-weight:300;letter-spacing:-.03em;margin:10px 0 4px}
+.card .val small{font-size:14px;opacity:.5;letter-spacing:0}
+.card .target{font-size:12px;opacity:.5}
+.card .state{display:inline-block;margin-top:12px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:4px 8px;border-radius:3px}
+.state.pass{background:rgba(28,107,74,.1);color:var(--ok)}
+.state.fail{background:rgba(163,48,48,.1);color:var(--bad)}
+.state.partial{background:rgba(154,103,18,.12);color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.5;padding:10px 0;border-bottom:1px solid var(--line);font-weight:600}
+td{padding:13px 0;border-bottom:1px solid var(--line)}
+td:nth-child(2),td:nth-child(3){font-variant-numeric:tabular-nums}
+.bar{display:inline-block;height:4px;background:var(--ink);opacity:.65;vertical-align:middle;margin-right:10px;border-radius:2px}
+.note{font-size:13px;line-height:1.6;opacity:.55;margin-top:18px}
+ol{padding-left:22px;margin:0}
+li{font-size:15px;line-height:1.75;padding:7px 0;opacity:.8}
+.files{display:flex;flex-wrap:wrap;gap:8px}
+.file{font:12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;padding:9px 12px;border:1px solid var(--line);border-radius:4px;background:var(--surface)}
+footer{border-top:1px solid var(--line);padding-top:28px;font-size:12px;line-height:1.6;opacity:.5}
+@media(max-width:640px){.wrap{padding:52px 20px 80px}.hero{flex-direction:column;align-items:flex-start;gap:24px}section{margin-bottom:48px}}

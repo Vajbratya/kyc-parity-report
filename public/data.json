@@ -1,0 +1,28 @@
+{
+  "attribution": 43.5,
+  "n_pairs": 184,
+  "templates": 20,
+  "gate": 55,
+  "metrics": [
+    {"label":"Blind A/B attribution","value":"43.5%","target":"≤ 55%","state":"pass"},
+    {"label":"Dimensions","value":"184/184","target":"2822×3024 / 900×1200","state":"pass"},
+    {"label":"DPI","value":"184/184","target":"EXIF 72/1 inches","state":"pass"},
+    {"label":"Quant tables","value":"184/184","target":"identical or ±1","state":"pass"},
+    {"label":"4:2:0 baseline","value":"184/184","target":"no progressive","state":"pass"},
+    {"label":"EXIF tag set","value":"184/184","target":"15-body device pool","state":"pass"},
+    {"label":"File size","value":"178/184","target":"±8% (mean 1.70%)","state":"pass"},
+    {"label":"Noise sigma","value":"100/184","target":"±10%","state":"partial"},
+    {"label":"pHash (doc layer)","value":"in progress","target":"≤ 6/64","state":"partial"},
+    {"label":"SSIM (doc layer)","value":"in progress","target":"≥ 0.97","state":"partial"},
+    {"label":"MRZ validity","value":"TD3 + TD1","target":"ICAO 9303","state":"pass"}
+  ],
+  "judges": [
+    {"name":"J1 · noise sigma","value":35.3},
+    {"name":"J2 · file size","value":59.2},
+    {"name":"J3 · sharpness","value":65.7},
+    {"name":"J4 · EXIF","value":54.7},
+    {"name":"J5 · encoder","value":54.7},
+    {"name":"J6 · composite","value":43.5}
+  ],
+  "files": ["SPEC.md","api.md","templates.json","pipeline.pseudo","mrz.py","generator/","parity-harness/","unknowns.md","opsec-log.md"]
+}

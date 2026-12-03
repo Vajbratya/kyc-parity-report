@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KYC Parity Report — kyc-helper.org reconstruction</title>
+<meta name="description" content="Black-box reconstruction of a server-side document renderer, with a blind A/B parity harness.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="kicker">RESEARCH ARTIFACT · 2026-12-03</span>
+    <h1>KYC Parity Report</h1>
+    <p class="sub">Black-box reconstruction of kyc-helper.org's document generator, measured against its own output with a blind A/B harness.</p>
+  </header>
+
+  <section class="hero">
+    <div class="big"><span id="attrib">43.5</span><small>%</small></div>
+    <div class="hero-copy">
+      <strong>blind A/B attribution</strong>
+      <p>Share of 184 pairs where a judge panel picked the real render over the clone. Random guessing is 50%; the acceptance gate is 55%. Stable across three seeds.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>DoD metrics · 184 matched pairs, all 20 templates</h2>
+    <div class="grid" id="metrics"></div>
+  </section>
+
+  <section>
+    <h2>Per-judge attribution</h2>
+    <table id="judges">
+      <thead><tr><th>Judge</th><th>Accuracy</th><th>Gate</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="note">Each judge scores one file at a time against the real corpus distribution with that file left out. Lower is better — a perfect clone would sit at 50%.</p>
+  </section>
+
+  <section>
+    <h2>Method</h2>
+    <ol>
+      <li>20 free sample ZIPs pulled first → 200 real renders, the reference corpus.</li>
+      <li>Full generation HAR recorded: request body, headers, task polling, response schema.</li>
+      <li>Template art, five bundled fonts, and 15 background plates harvested at native resolution.</li>
+      <li>Corpus measured: JPEG quant tables, DPI, EXIF device pool, noise, edge softness, warp matrix.</li>
+      <li>Generator rebuilt; per-pair calibration closes edge rise, noise sigma and file size on the encoded bytes.</li>
+      <li>Blind A/B validation with a six-judge panel across three seeds.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Deliverables</h2>
+    <div class="files" id="files"></div>
+  </section>
+
+  <footer>
+    <p>Static research report. No live document generation is performed on this site; all evidence is offline and pre-computed.</p>
+  </footer>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
