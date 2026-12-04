@@ -6,7 +6,7 @@ export default defineConfig({
 		compatibilityDate: "2026-12-03",
 		assets: {
 			htmlHandling: "auto-trailing-slash",
-			notFoundHandling: "404-page",
+			notFoundHandling: "single-page-application",
 		},
 		env: {
 			ASSETS: bindings.assets(),
