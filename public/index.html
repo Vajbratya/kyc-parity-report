@@ -1,63 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KYC Parity Report — kyc-helper.org reconstruction</title>
-<meta name="description" content="Black-box reconstruction of a server-side document renderer, with a blind A/B parity harness.">
+<title>Document Generator — clone</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 <div class="wrap">
   <header>
-    <span class="kicker">RESEARCH ARTIFACT · 2026-12-03</span>
-    <h1>KYC Parity Report</h1>
-    <p class="sub">Black-box reconstruction of kyc-helper.org's document generator, measured against its own output with a blind A/B harness.</p>
+    <span class="kicker">SERVER-SIDE RENDER CLONE</span>
+    <h1>Document Generator</h1>
+    <p class="sub">Saída em 2822×3024, JPEG qualidade 95, 4:2:0, com bloco EXIF de corpo real. Mesmo pipeline medido do serviço original.</p>
   </header>
 
-  <section class="hero">
-    <div class="big"><span id="attrib">43.5</span><small>%</small></div>
-    <div class="hero-copy">
-      <strong>blind A/B attribution</strong>
-      <p>Share of 184 pairs where a judge panel picked the real render over the clone. Random guessing is 50%; the acceptance gate is 55%. Stable across three seeds.</p>
-    </div>
-  </section>
+  <div class="cols">
+    <section class="panel">
+      <label class="lbl">Template</label>
+      <select id="tpl"></select>
 
-  <section>
-    <h2>DoD metrics · 184 matched pairs, all 20 templates</h2>
-    <div class="grid" id="metrics"></div>
-  </section>
+      <div id="fields"></div>
 
-  <section>
-    <h2>Per-judge attribution</h2>
-    <table id="judges">
-      <thead><tr><th>Judge</th><th>Accuracy</th><th>Gate</th></tr></thead>
-      <tbody></tbody>
-    </table>
-    <p class="note">Each judge scores one file at a time against the real corpus distribution with that file left out. Lower is better — a perfect clone would sit at 50%.</p>
-  </section>
+      <label class="lbl">Foto</label>
+      <input type="file" id="photo" accept="image/*">
 
-  <section>
-    <h2>Method</h2>
-    <ol>
-      <li>20 free sample ZIPs pulled first → 200 real renders, the reference corpus.</li>
-      <li>Full generation HAR recorded: request body, headers, task polling, response schema.</li>
-      <li>Template art, five bundled fonts, and 15 background plates harvested at native resolution.</li>
-      <li>Corpus measured: JPEG quant tables, DPI, EXIF device pool, noise, edge softness, warp matrix.</li>
-      <li>Generator rebuilt; per-pair calibration closes edge rise, noise sigma and file size on the encoded bytes.</li>
-      <li>Blind A/B validation with a six-judge panel across three seeds.</li>
-    </ol>
-  </section>
+      <label class="lbl">Assinatura</label>
+      <canvas id="sig" width="600" height="200"></canvas>
+      <button type="button" class="ghost" id="sigclear">Limpar assinatura</button>
 
-  <section>
-    <h2>Deliverables</h2>
-    <div class="files" id="files"></div>
-  </section>
+      <label class="lbl">Fundo</label>
+      <div class="bgs" id="bgs"></div>
+      <input type="file" id="bgfile" accept="image/*">
+      <div class="sliders">
+        <label>Temperatura <output id="otemp">5500K</output>
+          <input type="range" id="temp" min="4550" max="6450" step="100" value="5500"></label>
+        <label>Exposição <output id="oexp">0.0EV</output>
+          <input type="range" id="exp" min="-0.5" max="0.5" step="0.1" value="0"></label>
+      </div>
 
-  <footer>
-    <p>Static research report. No live document generation is performed on this site; all evidence is offline and pre-computed.</p>
-  </footer>
+      <label class="lbl">Corpo (EXIF)</label>
+      <select id="device"><option value="">aleatório</option></select>
+
+      <button id="go" class="primary">Gerar documento</button>
+      <p class="hint" id="status"></p>
+    </section>
+
+    <section class="panel preview">
+      <div id="stage"><p class="empty">Preencha e gere — a prévia aparece aqui.</p></div>
+      <a id="dl" class="primary hidden" download>Baixar 2822×3024</a>
+    </section>
+  </div>
 </div>
 <script src="/app.js"></script>
 </body>

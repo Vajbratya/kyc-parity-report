@@ -1,0 +1,1348 @@
+{
+ "USA Passport(2007),us-07,pt": {
+  "slug": "usa-passport2007",
+  "name": "USA Passport(2007)",
+  "code": "us-07",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "state_all",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "usa-passport2007.jpg"
+ },
+ "USA Passport(2021),us-21,pt": {
+  "slug": "usa-passport2021",
+  "name": "USA Passport(2021)",
+  "code": "us-21",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "state_all",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "usa-passport2021.jpg"
+ },
+ "United Kingdom Passport,gb,pt": {
+  "slug": "united-kingdom-passport",
+  "name": "United Kingdom Passport",
+  "code": "gb",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "city",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "united-kingdom-passport.jpg"
+ },
+ "France Passport,fr,pt": {
+  "slug": "france-passport",
+  "name": "France Passport",
+  "code": "fr",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "city",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Address line 1",
+    "key": "addressl1",
+    "fillkey": "addressl1",
+    "placeholder": "Billing Address Line 1",
+    "optional": false,
+    "hide": true
+   },
+   {
+    "type": "input",
+    "label": "Address line 2",
+    "key": "addressl2",
+    "fillkey": "addressl2",
+    "placeholder": "Billing Address Line 2",
+    "optional": false,
+    "hide": true
+   },
+   {
+    "type": "input",
+    "label": "HGT",
+    "key": "hgt",
+    "fillkey": "hgt",
+    "placeholder": "hgt",
+    "optional": false,
+    "hide": true
+   },
+   {
+    "type": "input",
+    "label": "Color of eye",
+    "key": "coe",
+    "fillkey": "coe",
+    "placeholder": "Color of eye",
+    "optional": false,
+    "hide": true
+   }
+  ],
+  "art": "france-passport.jpg"
+ },
+ "Mexico Passport,mx,pt": {
+  "slug": "mexico-passport",
+  "name": "Mexico Passport",
+  "code": "mx",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "city",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "mexico-passport.jpg"
+ },
+ "Japan Passport,jp,pt": {
+  "slug": "japan-passport",
+  "name": "Japan Passport",
+  "code": "jp",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname_en",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname_en",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "city_en",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "ID NUMBER",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "12 digits",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Firstname_zh",
+    "key": "Firstname_zh",
+    "fillkey": "firstname_zh",
+    "placeholder": "Firstname_zh",
+    "optional": false,
+    "hide": true
+   },
+   {
+    "type": "input",
+    "label": "Lastname_zh",
+    "key": "Lastname_zh",
+    "fillkey": "lastname_zh",
+    "placeholder": "Lastname_zh",
+    "optional": false,
+    "hide": true
+   }
+  ],
+  "art": "japan-passport.jpg"
+ },
+ "Japan IDCard,jp,id": {
+  "slug": "japan-idcard",
+  "name": "Japan IDCard",
+  "code": "jp",
+  "type": "id",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname_zh",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname_zh",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "City",
+    "key": "City",
+    "fillkey": "city_zh",
+    "placeholder": "City",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Address",
+    "key": "Address",
+    "fillkey": "address_detail",
+    "placeholder": "Detailed Address",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "ID NUMBER",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "12 digits",
+    "optional": true
+   }
+  ],
+  "art": "japan-idcard.jpg"
+ },
+ "Japan Driver License,jp,dr": {
+  "slug": "japan-driver-license",
+  "name": "Japan Driver License",
+  "code": "jp",
+  "type": "dr",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname_zh",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname_zh",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Prefecture",
+    "key": "State",
+    "fillkey": "state_zh",
+    "placeholder": "e.g. Tokyo",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Address",
+    "key": "Address",
+    "fillkey": "address_detail",
+    "placeholder": "Detailed Address",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Driver License Number",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "12 digits",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "LICENSE CONDITIONS",
+    "key": "Conditions",
+    "fillkey": "",
+    "placeholder": "Shown in [\u514d\u8a31\u306e\u6761\u4ef6\u7b49], e.g. Glasses, Automatic only",
+    "optional": true
+   }
+  ],
+  "art": "japan-driver-license.jpg"
+ },
+ "Singapore Passport,sg,pt": {
+  "slug": "singapore-passport",
+  "name": "Singapore Passport",
+  "code": "sg",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Name",
+    "key": "Name",
+    "fillkey": "name",
+    "placeholder": "total name",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "singapore-passport.jpg"
+ },
+ "India Passport,in,pt": {
+  "slug": "india-passport",
+  "name": "India Passport",
+  "code": "in",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "state_all",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "india-passport.jpg"
+ },
+ "Canada Passport,ca,pt": {
+  "slug": "canada-passport",
+  "name": "Canada Passport",
+  "code": "ca",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "state_all",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "canada-passport.jpg"
+ },
+ "Belarus Passport,by,pt": {
+  "slug": "belarus-passport",
+  "name": "Belarus Passport",
+  "code": "by",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "state_all",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "belarus-passport.jpg"
+ },
+ "Turkey Passport,tr,pt": {
+  "slug": "turkey-passport",
+  "name": "Turkey Passport",
+  "code": "tr",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "city",
+    "placeholder": "Use city name, refer to autofill",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "PERS.ID NO",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "Up to 10-digit, Shown in [PERS.ID NO]",
+    "optional": true
+   }
+  ],
+  "art": "turkey-passport.jpg"
+ },
+ "Russian Passport,ru,pt": {
+  "slug": "russian-passport",
+  "name": "Russian Passport",
+  "code": "ru",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "city",
+    "placeholder": "Use city name, refer to autofill",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra num",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "Shown in MRZ",
+    "optional": true
+   }
+  ],
+  "art": "russian-passport.jpg"
+ },
+ "Ukraine Passport,ua,pt": {
+  "slug": "ukraine-passport",
+  "name": "Ukraine Passport",
+  "code": "ua",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "state_all",
+    "placeholder": "Use full state name, refer to autofill",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Record No",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "Up to 14-digit, Shown in [Record No]",
+    "optional": true
+   }
+  ],
+  "art": "ukraine-passport.jpg"
+ },
+ "Uzbekistan Passport,uz,pt": {
+  "slug": "uzbekistan-passport",
+  "name": "Uzbekistan Passport",
+  "code": "uz",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "state_all",
+    "placeholder": "Employ acronyms",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "Will be set to MILLATI",
+    "optional": true
+   }
+  ],
+  "art": "uzbekistan-passport.jpg"
+ },
+ "Taiwan Passport,tw,pt": {
+  "slug": "taiwan-passport",
+  "name": "Taiwan Passport",
+  "code": "tw",
+  "type": "pt",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Name",
+    "key": "Name",
+    "fillkey": "name",
+    "placeholder": "Name",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Nickname",
+    "key": "Nickname",
+    "fillkey": "nickname",
+    "placeholder": "Nickname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Birth of place",
+    "key": "Birth of place",
+    "fillkey": "city",
+    "placeholder": "Birth of place",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "PID",
+    "key": "PID",
+    "fillkey": "",
+    "placeholder": "Passport ID",
+    "optional": true
+   },
+   {
+    "type": "input",
+    "label": "Extra Infos",
+    "key": "Extra Infos",
+    "fillkey": "",
+    "placeholder": "ID card, etc.",
+    "optional": true
+   }
+  ],
+  "art": "taiwan-passport.jpg"
+ },
+ "Mississippi Driver License,us-ms,dr": {
+  "slug": "mississippi-driver-license",
+  "name": "Mississippi Driver License",
+  "code": "us-ms",
+  "type": "dr",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Address",
+    "key": "Address",
+    "fillkey": "address",
+    "placeholder": "Address + Zipcode",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "HGT",
+    "key": "HGT",
+    "fillkey": "hgt",
+    "placeholder": "HGT",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "EYES",
+    "key": "EYES",
+    "fillkey": "eyes",
+    "placeholder": "color of eyes (GRN,BLU...)",
+    "optional": true
+   }
+  ],
+  "art": "mississippi-driver-license.jpg"
+ },
+ "Washington Driver License,us-wa,dr": {
+  "slug": "washington-driver-license",
+  "name": "Washington Driver License",
+  "code": "us-wa",
+  "type": "dr",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Address",
+    "key": "Address",
+    "fillkey": "address",
+    "placeholder": "Address + Zipcode",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "HGT",
+    "key": "HGT",
+    "fillkey": "hgt",
+    "placeholder": "HGT",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "EYES",
+    "key": "EYES",
+    "fillkey": "eyes",
+    "placeholder": "color of eyes (GRN,BLU...)",
+    "optional": true
+   }
+  ],
+  "art": "washington-driver-license.jpg"
+ },
+ "NewYork Driver License,us-ny,dr": {
+  "slug": "newyork-driver-license",
+  "name": "NewYork Driver License",
+  "code": "us-ny",
+  "type": "dr",
+  "fields": [
+   {
+    "type": "input",
+    "label": "Firstname",
+    "key": "Firstname",
+    "fillkey": "firstname",
+    "placeholder": "Firstname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Lastname",
+    "key": "Lastname",
+    "fillkey": "lastname",
+    "placeholder": "Lastname",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "Address",
+    "key": "Address",
+    "fillkey": "address",
+    "placeholder": "Address + Zipcode",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Birthday",
+    "key": "Birthday",
+    "fillkey": "birthday",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "calendar",
+    "label": "Date of Issue",
+    "key": "Date of Issue",
+    "fillkey": "issuedate",
+    "placeholder": "",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "HGT",
+    "key": "HGT",
+    "fillkey": "hgt",
+    "placeholder": "HGT",
+    "optional": false
+   },
+   {
+    "type": "input",
+    "label": "EYES",
+    "key": "EYES",
+    "fillkey": "eyes",
+    "placeholder": "color of eyes (GRN,BLU...)",
+    "optional": true
+   }
+  ],
+  "art": "newyork-driver-license.jpg"
+ }
+}
