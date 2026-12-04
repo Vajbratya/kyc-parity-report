@@ -62,7 +62,43 @@
     "optional": true
    }
   ],
-  "art": "usa-passport2007.jpg"
+  "art": "usa-passport2007.jpg",
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 377,
+    "y": 584,
+    "size": 11
+   },
+   {
+    "key": "Firstname",
+    "x": 292,
+    "y": 603,
+    "size": 11
+   },
+   {
+    "key": "Birthday",
+    "x": 394,
+    "y": 665,
+    "size": 11
+   },
+   {
+    "key": "Birth of place",
+    "x": 397,
+    "y": 693,
+    "size": 11
+   },
+   {
+    "key": "PID",
+    "x": 641,
+    "y": 733,
+    "size": 10
+   }
+  ],
+  "design": [
+   933,
+   1000
+  ]
  },
  "USA Passport(2021),us-21,pt": {
   "slug": "usa-passport2021",
@@ -127,7 +163,12 @@
     "optional": true
    }
   ],
-  "art": "usa-passport2021.jpg"
+  "art": "usa-passport2021.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "United Kingdom Passport,gb,pt": {
   "slug": "united-kingdom-passport",
@@ -192,7 +233,12 @@
     "optional": true
    }
   ],
-  "art": "united-kingdom-passport.jpg"
+  "art": "united-kingdom-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "France Passport,fr,pt": {
   "slug": "france-passport",
@@ -293,7 +339,12 @@
     "hide": true
    }
   ],
-  "art": "france-passport.jpg"
+  "art": "france-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Mexico Passport,mx,pt": {
   "slug": "mexico-passport",
@@ -358,7 +409,12 @@
     "optional": true
    }
   ],
-  "art": "mexico-passport.jpg"
+  "art": "mexico-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Japan Passport,jp,pt": {
   "slug": "japan-passport",
@@ -441,7 +497,12 @@
     "hide": true
    }
   ],
-  "art": "japan-passport.jpg"
+  "art": "japan-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Japan IDCard,jp,id": {
   "slug": "japan-idcard",
@@ -506,7 +567,12 @@
     "optional": true
    }
   ],
-  "art": "japan-idcard.jpg"
+  "art": "japan-idcard.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Japan Driver License,jp,dr": {
   "slug": "japan-driver-license",
@@ -579,7 +645,12 @@
     "optional": true
    }
   ],
-  "art": "japan-driver-license.jpg"
+  "art": "japan-driver-license.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Singapore Passport,sg,pt": {
   "slug": "singapore-passport",
@@ -628,7 +699,12 @@
     "optional": true
    }
   ],
-  "art": "singapore-passport.jpg"
+  "art": "singapore-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "India Passport,in,pt": {
   "slug": "india-passport",
@@ -693,7 +769,12 @@
     "optional": true
    }
   ],
-  "art": "india-passport.jpg"
+  "art": "india-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Canada Passport,ca,pt": {
   "slug": "canada-passport",
@@ -758,7 +839,12 @@
     "optional": true
    }
   ],
-  "art": "canada-passport.jpg"
+  "art": "canada-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Belarus Passport,by,pt": {
   "slug": "belarus-passport",
@@ -823,7 +909,12 @@
     "optional": true
    }
   ],
-  "art": "belarus-passport.jpg"
+  "art": "belarus-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Turkey Passport,tr,pt": {
   "slug": "turkey-passport",
@@ -888,7 +979,12 @@
     "optional": true
    }
   ],
-  "art": "turkey-passport.jpg"
+  "art": "turkey-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Russian Passport,ru,pt": {
   "slug": "russian-passport",
@@ -953,7 +1049,12 @@
     "optional": true
    }
   ],
-  "art": "russian-passport.jpg"
+  "art": "russian-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Ukraine Passport,ua,pt": {
   "slug": "ukraine-passport",
@@ -1018,7 +1119,12 @@
     "optional": true
    }
   ],
-  "art": "ukraine-passport.jpg"
+  "art": "ukraine-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Uzbekistan Passport,uz,pt": {
   "slug": "uzbekistan-passport",
@@ -1083,7 +1189,12 @@
     "optional": true
    }
   ],
-  "art": "uzbekistan-passport.jpg"
+  "art": "uzbekistan-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Taiwan Passport,tw,pt": {
   "slug": "taiwan-passport",
@@ -1148,7 +1259,12 @@
     "optional": true
    }
   ],
-  "art": "taiwan-passport.jpg"
+  "art": "taiwan-passport.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Mississippi Driver License,us-ms,dr": {
   "slug": "mississippi-driver-license",
@@ -1213,7 +1329,12 @@
     "optional": true
    }
   ],
-  "art": "mississippi-driver-license.jpg"
+  "art": "mississippi-driver-license.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "Washington Driver License,us-wa,dr": {
   "slug": "washington-driver-license",
@@ -1278,7 +1399,12 @@
     "optional": true
    }
   ],
-  "art": "washington-driver-license.jpg"
+  "art": "washington-driver-license.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  },
  "NewYork Driver License,us-ny,dr": {
   "slug": "newyork-driver-license",
@@ -1343,6 +1469,11 @@
     "optional": true
    }
   ],
-  "art": "newyork-driver-license.jpg"
+  "art": "newyork-driver-license.jpg",
+  "slots": [],
+  "design": [
+   933,
+   1000
+  ]
  }
 }

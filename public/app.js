@@ -8,10 +8,16 @@ const PLATES = [
 
 const $ = (s) => document.querySelector(s);
 const state = { tpl: null, bg: PLATES[6], customBg: null, photoData: null, sigData: null };
+window.state = state;
 
 init();
 
 async function init() {
+  try {
+    const f = new FontFace("ZQK", "url(/fonts/ZQKfreefont-2.ttf)");
+    await f.load();
+    document.fonts.add(f);
+  } catch (e) { /* falls back to monospace */ }
   const el = await fetch("/templates.json?v=1").then((r) => r.json());
   const sel = $("#tpl");
   sel.innerHTML = Object.entries(el)
@@ -39,9 +45,17 @@ async function init() {
   $("#device").innerHTML += devs.map((d) => `<option value="${d}">${d.replace("|", " ")}</option>`).join("");
 
   $("#photo").onchange = (e) => readFile(e.target.files[0], (d) => (state.photoData = d));
-  $("#bgfile").onchange = (e) => readFile(e.target.files[0], async (d) => {
-    state.customBg = d;
-    document.querySelectorAll(".bg").forEach((b) => b.classList.remove("on"));
+  const bgInput = $("#bgfile");
+  bgInput.addEventListener("change", () => {
+    const file = bgInput.files && bgInput.files[0];
+    if (!file) return;
+    const fr = new FileReader();
+    fr.onload = () => {
+      state.customBg = fr.result;
+      document.querySelectorAll(".bg").forEach((b) => b.classList.remove("on"));
+      $("#status").textContent = "Fundo customizado carregado: " + file.name;
+    };
+    fr.readAsDataURL(file);
   });
 
   setupSig();
@@ -101,7 +115,7 @@ async function prepareBg() {
   const src = state.customBg ? await load(state.customBg) : await load("/plates/" + state.bg);
   const temp = Number($("#temp").value);
   const exp = Number($("#exp").value);
-  if (!state.customBg && temp === 5500 && exp === 0) return src;
+  if (!state.customBg) return src;
 
   const targetH = 3000;
   const scale = targetH / src.height;
@@ -154,6 +168,39 @@ function saturate(px, m) {
 
 const clamp = (v) => (v > 255 ? 255 : v < 0 ? 0 : v);
 
+function drawSlots(ctx, t, v, art, dx, dy, dw, dh) {
+  if (!t.slots || !t.slots.length) return;
+  const sx = dw / t.design[0];
+  const sy = dh / t.design[1];
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(dx, dy, dw, dh);
+  ctx.clip();
+  ctx.font = `${Math.round(12 * sy)}px ZQK, monospace`;
+  ctx.fillStyle = "#1b1b20";
+  ctx.textBaseline = "alphabetic";
+  for (const slot of t.slots) {
+    const val = v[slot.key];
+    if (!val) continue;
+    const px = dx + slot.x * sx;
+    const py = dy + slot.y * sy;
+    const size = slot.size * sy;
+    const padX = 8 * sx;
+    const patchX = Math.max(dx, px - padX);
+    const patchY = Math.max(dy, py - size * 1.25);
+    const patchW = Math.min(dx + dw - patchX, Math.max(val.length * size * 0.62, 30 * sx) + padX * 2);
+    const patchH = Math.min(dy + dh - patchY, size * 1.75);
+    ctx.save();
+    ctx.filter = "blur(" + Math.max(1, Math.round(size * 0.09)) + "px)";
+    ctx.drawImage(art, (patchX - dx) / sx, (patchY - dy) / sy, patchW / sx, patchH / sy,
+                  patchX, patchY, patchW, patchH);
+    ctx.restore();
+    ctx.font = Math.round(size) + "px ZQK, monospace";
+    ctx.fillText(val.toUpperCase(), px, py + size * 0.85);
+  }
+  ctx.restore();
+}
+
 function load(src) {
   return new Promise((res, rej) => {
     const i = new Image();
@@ -180,7 +227,10 @@ async function generate() {
     // background: cover the doc canvas
     const bs = Math.max(OUT_W / bg.width, OUT_H / bg.height);
     ctx.drawImage(bg, (OUT_W - bg.width * bs) / 2, (OUT_H - bg.height * bs) / 2, bg.width * bs, bg.height * bs);
+
+    const dw = OUT_W, dh = OUT_H, dx = 0, dy = 0;
     ctx.drawImage(art, 0, 0, OUT_W, OUT_H);
+    drawSlots(ctx, t, v, art, dx, dy, dw, dh);
 
     if (state.photoData) {
       const ph = await load(state.photoData);
@@ -198,6 +248,10 @@ async function generate() {
       const sig = await load(state.sigData);
       ctx.drawImage(sig, OUT_W * 0.06, OUT_H * 0.80, OUT_W * 0.26, OUT_W * 0.086);
     }
+
+    const temp = Number($("#temp").value);
+    const exp = Number($("#exp").value);
+    if (temp !== 5500 || exp !== 0) adjust(ctx, OUT_W, OUT_H, temp, exp);
 
     $("#stage").innerHTML = "";
     const small = document.createElement("canvas");
