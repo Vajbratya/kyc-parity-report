@@ -66,39 +66,80 @@
   "slots": [
    {
     "key": "Lastname",
-    "x": 377,
-    "y": 584,
-    "size": 11
+    "x": 1239,
+    "y": 1779,
+    "size": 40,
+    "w": 178,
+    "h": 34,
+    "score": 0.45,
+    "font": "JP"
    },
    {
     "key": "Firstname",
-    "x": 292,
-    "y": 603,
-    "size": 11
+    "x": 1239,
+    "y": 1868,
+    "size": 36,
+    "w": 112,
+    "h": 36,
+    "score": 0.33,
+    "font": "ARIAL"
    },
    {
     "key": "Birthday",
-    "x": 394,
-    "y": 665,
-    "size": 11
+    "x": 1239,
+    "y": 2019,
+    "size": 33,
+    "w": 232,
+    "h": 40,
+    "score": 0.24,
+    "font": "ARIALUNI"
    },
    {
     "key": "Birth of place",
-    "x": 397,
-    "y": 693,
-    "size": 11
+    "x": 1239,
+    "y": 2125,
+    "size": 30,
+    "w": 343,
+    "h": 30,
+    "score": 0.18,
+    "font": "JP"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1239,
+    "y": 2192,
+    "size": 30,
+    "w": 207,
+    "h": 26,
+    "score": 0.19,
+    "font": "Furore"
+   },
+   {
+    "key": "Extra Infos",
+    "x": 1239,
+    "y": 2378,
+    "size": 24,
+    "w": 166,
+    "h": 22,
+    "score": 0.16,
+    "font": "Furore"
    },
    {
     "key": "PID",
-    "x": 641,
-    "y": 733,
-    "size": 10
+    "x": 1779,
+    "y": 1724,
+    "size": 41,
+    "w": 235,
+    "h": 36,
+    "score": 0.2,
+    "font": "ZQK"
    }
   ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "d Mmm yyyy"
  },
  "USA Passport(2021),us-21,pt": {
   "slug": "usa-passport2021",
@@ -164,11 +205,73 @@
    }
   ],
   "art": "usa-passport2021.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1151,
+    "y": 1818,
+    "size": 47,
+    "w": 208,
+    "h": 40,
+    "score": 0.41,
+    "font": "Furore"
+   },
+   {
+    "key": "Firstname",
+    "x": 1121,
+    "y": 1919,
+    "size": 23,
+    "w": 72,
+    "h": 24,
+    "score": 0.21,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1116,
+    "y": 2103,
+    "size": 20,
+    "w": 134,
+    "h": 24,
+    "score": 0.19,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1123,
+    "y": 2243,
+    "size": 26,
+    "w": 164,
+    "h": 24,
+    "score": 0.17,
+    "font": "HFBUBU"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1202,
+    "y": 2250,
+    "size": 18,
+    "w": 129,
+    "h": 22,
+    "score": 0.22,
+    "font": "ZQK"
+   },
+   {
+    "key": "PID",
+    "x": 2669,
+    "y": 1441,
+    "size": 22,
+    "w": 120,
+    "h": 20,
+    "score": 0.14,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "dd MON yyyy"
  },
  "United Kingdom Passport,gb,pt": {
   "slug": "united-kingdom-passport",
@@ -234,11 +337,73 @@
    }
   ],
   "art": "united-kingdom-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1181,
+    "y": 1771,
+    "size": 25,
+    "w": 109,
+    "h": 18,
+    "score": 0.26,
+    "font": "Furore"
+   },
+   {
+    "key": "Firstname",
+    "x": 1181,
+    "y": 1810,
+    "size": 37,
+    "w": 114,
+    "h": 34,
+    "score": 0.41,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1181,
+    "y": 2019,
+    "size": 37,
+    "w": 138,
+    "h": 34,
+    "score": 0.25,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1287,
+    "y": 2118,
+    "size": 36,
+    "w": 133,
+    "h": 32,
+    "score": 0.58,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1181,
+    "y": 2188,
+    "size": 34,
+    "w": 128,
+    "h": 34,
+    "score": 0.28,
+    "font": "ARIAL"
+   },
+   {
+    "key": "PID",
+    "x": 1681,
+    "y": 1693,
+    "size": 38,
+    "w": 214,
+    "h": 38,
+    "score": 0.35,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "dd MON /MON yy"
  },
  "France Passport,fr,pt": {
   "slug": "france-passport",
@@ -340,11 +505,84 @@
    }
   ],
   "art": "france-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "PID",
+    "x": 1799,
+    "y": 1688,
+    "size": 38,
+    "w": 214,
+    "h": 38,
+    "score": 0.3,
+    "font": "ZQK"
+   },
+   {
+    "key": "Lastname",
+    "x": 1150,
+    "y": 1756,
+    "size": 45,
+    "w": 198,
+    "h": 36,
+    "score": 0.42,
+    "font": "HFBUBU"
+   },
+   {
+    "key": "Firstname",
+    "x": 1261,
+    "y": 1849,
+    "size": 40,
+    "w": 126,
+    "h": 36,
+    "score": 0.4,
+    "font": "Furore"
+   },
+   {
+    "key": "Birthday",
+    "x": 1261,
+    "y": 2044,
+    "size": 28,
+    "w": 174,
+    "h": 36,
+    "score": 0.53,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1498,
+    "y": 2041,
+    "size": 43,
+    "w": 161,
+    "h": 32,
+    "score": 0.49,
+    "font": "HFBUBU"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1261,
+    "y": 2096,
+    "size": 20,
+    "w": 123,
+    "h": 24,
+    "score": 0.3,
+    "font": "ZQK"
+   },
+   {
+    "key": "Extra Infos",
+    "x": 1676,
+    "y": 2143,
+    "size": 28,
+    "w": 223,
+    "h": 26,
+    "score": 0.22,
+    "font": "Furore"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "font": "ZQKfreefont-2.ttf",
+  "datefmt": "dd mm yyyy"
  },
  "Mexico Passport,mx,pt": {
   "slug": "mexico-passport",
@@ -410,11 +648,83 @@
    }
   ],
   "art": "mexico-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1353,
+    "y": 1794,
+    "size": 38,
+    "w": 168,
+    "h": 32,
+    "score": 0.36,
+    "font": "JP"
+   },
+   {
+    "key": "Firstname",
+    "x": 1353,
+    "y": 1868,
+    "size": 36,
+    "w": 110,
+    "h": 30,
+    "score": 0.33,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "PID",
+    "x": 2016,
+    "y": 1709,
+    "size": 34,
+    "w": 193,
+    "h": 30,
+    "score": 0.39,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Birthday",
+    "x": 1353,
+    "y": 2023,
+    "size": 28,
+    "w": 175,
+    "h": 34,
+    "score": 0.46,
+    "font": "Digital"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1451,
+    "y": 2093,
+    "size": 38,
+    "w": 144,
+    "h": 30,
+    "score": 0.33,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1353,
+    "y": 2179,
+    "size": 28,
+    "w": 175,
+    "h": 34,
+    "score": 0.41,
+    "font": "Digital"
+   },
+   {
+    "key": "Extra Infos",
+    "x": 1772,
+    "y": 2028,
+    "size": 33,
+    "w": 337,
+    "h": 32,
+    "score": 0.26,
+    "font": "ARIAL"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "dd MM yyyy"
  },
  "Japan Passport,jp,pt": {
   "slug": "japan-passport",
@@ -498,11 +808,74 @@
    }
   ],
   "art": "japan-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "PID",
+    "x": 1913,
+    "y": 1633,
+    "size": 23,
+    "w": 127,
+    "h": 18,
+    "score": 0.22,
+    "font": "ZQK"
+   },
+   {
+    "key": "Lastname",
+    "x": 1359,
+    "y": 1769,
+    "size": 47,
+    "w": 205,
+    "h": 40,
+    "score": 0.4,
+    "font": "ZQK"
+   },
+   {
+    "key": "Firstname",
+    "x": 1394,
+    "y": 1820,
+    "size": 20,
+    "w": 61,
+    "h": 18,
+    "score": 0.35,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1397,
+    "y": 1905,
+    "size": 17,
+    "w": 110,
+    "h": 22,
+    "score": 0.34,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1539,
+    "y": 2026,
+    "size": 48,
+    "w": 181,
+    "h": 32,
+    "score": 0.44,
+    "font": "Furore"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1359,
+    "y": 2073,
+    "size": 23,
+    "w": 141,
+    "h": 28,
+    "score": 0.29,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "font": "ZQKfreefont-2.ttf",
+  "datefmt": "dd mm yyyy"
  },
  "Japan IDCard,jp,id": {
   "slug": "japan-idcard",
@@ -568,11 +941,83 @@
    }
   ],
   "art": "japan-idcard.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 921,
+    "y": 1107,
+    "size": 29,
+    "w": 53,
+    "h": 26,
+    "score": 0.37,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Firstname",
+    "x": 1006,
+    "y": 1101,
+    "size": 47,
+    "w": 89,
+    "h": 40,
+    "score": 0.31,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Address",
+    "x": 342,
+    "y": 1396,
+    "size": 29,
+    "w": 361,
+    "h": 18,
+    "score": 0.04,
+    "font": "JP"
+   },
+   {
+    "key": "City",
+    "x": 1469,
+    "y": 1432,
+    "size": 51,
+    "w": 96,
+    "h": 26,
+    "score": 0.24,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Birthday",
+    "x": 1071,
+    "y": 1337,
+    "size": 48,
+    "w": 305,
+    "h": 36,
+    "score": 0.17,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1835,
+    "y": 1361,
+    "size": 32,
+    "w": 298,
+    "h": 20,
+    "score": 0.11,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "PID",
+    "x": 278,
+    "y": 1629,
+    "size": 21,
+    "w": 293,
+    "h": 24,
+    "score": 0.09,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "cj"
  },
  "Japan Driver License,jp,dr": {
   "slug": "japan-driver-license",
@@ -641,16 +1086,88 @@
     "label": "LICENSE CONDITIONS",
     "key": "Conditions",
     "fillkey": "",
-    "placeholder": "Shown in [\u514d\u8a31\u306e\u6761\u4ef6\u7b49], e.g. Glasses, Automatic only",
+    "placeholder": "Shown in [免許の条件等], e.g. Glasses, Automatic only",
     "optional": true
    }
   ],
   "art": "japan-driver-license.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 887,
+    "y": 1072,
+    "size": 31,
+    "w": 59,
+    "h": 26,
+    "score": 0.29,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Firstname",
+    "x": 996,
+    "y": 1080,
+    "size": 34,
+    "w": 65,
+    "h": 32,
+    "score": 0.18,
+    "font": "JP"
+   },
+   {
+    "key": "Birthday",
+    "x": 1616,
+    "y": 1097,
+    "size": 25,
+    "w": 240,
+    "h": 24,
+    "score": 0.12,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Address",
+    "x": 770,
+    "y": 1236,
+    "size": 30,
+    "w": 356,
+    "h": 18,
+    "score": 0.06,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 907,
+    "y": 1313,
+    "size": 26,
+    "w": 248,
+    "h": 20,
+    "score": 0.09,
+    "font": "JP"
+   },
+   {
+    "key": "Conditions",
+    "x": 803,
+    "y": 1511,
+    "size": 9,
+    "w": 11,
+    "h": 20,
+    "score": 0.35,
+    "font": "ZQK"
+   },
+   {
+    "key": "PID",
+    "x": 910,
+    "y": 1680,
+    "size": 39,
+    "w": 293,
+    "h": 40,
+    "score": 0.17,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "cj"
  },
  "Singapore Passport,sg,pt": {
   "slug": "singapore-passport",
@@ -700,11 +1217,63 @@
    }
   ],
   "art": "singapore-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Name",
+    "x": 1237,
+    "y": 1813,
+    "size": 25,
+    "w": 202,
+    "h": 24,
+    "score": 0.13,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1237,
+    "y": 1944,
+    "size": 25,
+    "w": 172,
+    "h": 30,
+    "score": 0.18,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1237,
+    "y": 2022,
+    "size": 23,
+    "w": 161,
+    "h": 28,
+    "score": 0.2,
+    "font": "ZQK"
+   },
+   {
+    "key": "PID",
+    "x": 1220,
+    "y": 1664,
+    "size": 37,
+    "w": 206,
+    "h": 30,
+    "score": 0.22,
+    "font": "HFBUBU"
+   },
+   {
+    "key": "Extra Infos",
+    "x": 1237,
+    "y": 2148,
+    "size": 36,
+    "w": 198,
+    "h": 32,
+    "score": 0.2,
+    "font": "Furore"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "dd Mmm yyyy"
  },
  "India Passport,in,pt": {
   "slug": "india-passport",
@@ -770,11 +1339,84 @@
    }
   ],
   "art": "india-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1266,
+    "y": 1747,
+    "size": 38,
+    "w": 167,
+    "h": 34,
+    "score": 0.45,
+    "font": "ZQK"
+   },
+   {
+    "key": "Firstname",
+    "x": 1266,
+    "y": 1837,
+    "size": 33,
+    "w": 106,
+    "h": 34,
+    "score": 0.55,
+    "font": "ZQK"
+   },
+   {
+    "key": "PID",
+    "x": 1749,
+    "y": 1588,
+    "size": 30,
+    "w": 151,
+    "h": 30,
+    "score": 0.2,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1867,
+    "y": 1914,
+    "size": 34,
+    "w": 218,
+    "h": 36,
+    "score": 0.28,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1266,
+    "y": 2014,
+    "size": 38,
+    "w": 211,
+    "h": 36,
+    "score": 0.46,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1420,
+    "y": 2199,
+    "size": 34,
+    "w": 218,
+    "h": 36,
+    "score": 0.29,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Expiry",
+    "x": 1853,
+    "y": 2191,
+    "size": 34,
+    "w": 218,
+    "h": 36,
+    "score": 0.38,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "font": "ZQKfreefont-2.ttf",
+  "datefmt": "dd/mm/yyyy"
  },
  "Canada Passport,ca,pt": {
   "slug": "canada-passport",
@@ -840,11 +1482,84 @@
    }
   ],
   "art": "canada-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1232,
+    "y": 1760,
+    "size": 38,
+    "w": 166,
+    "h": 36,
+    "score": 0.52,
+    "font": "ZQK"
+   },
+   {
+    "key": "Firstname",
+    "x": 1233,
+    "y": 1831,
+    "size": 32,
+    "w": 101,
+    "h": 32,
+    "score": 0.54,
+    "font": "ZQK"
+   },
+   {
+    "key": "PID",
+    "x": 2398,
+    "y": 1676,
+    "size": 54,
+    "w": 270,
+    "h": 36,
+    "score": 0.24,
+    "font": "JP"
+   },
+   {
+    "key": "Birthday",
+    "x": 1172,
+    "y": 2011,
+    "size": 33,
+    "w": 127,
+    "h": 26,
+    "score": 0.27,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1421,
+    "y": 2038,
+    "size": 36,
+    "w": 156,
+    "h": 28,
+    "score": 0.45,
+    "font": "HFBUBU"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1267,
+    "y": 2118,
+    "size": 36,
+    "w": 133,
+    "h": 32,
+    "score": 0.39,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Expiry",
+    "x": 1259,
+    "y": 2185,
+    "size": 36,
+    "w": 135,
+    "h": 30,
+    "score": 0.44,
+    "font": "ARIAL"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "font": "ZQKfreefont-2.ttf",
+  "datefmt": "dd MON /MON yy"
  },
  "Belarus Passport,by,pt": {
   "slug": "belarus-passport",
@@ -910,11 +1625,74 @@
    }
   ],
   "art": "belarus-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1162,
+    "y": 1700,
+    "size": 45,
+    "w": 197,
+    "h": 34,
+    "score": 0.46,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Firstname",
+    "x": 1225,
+    "y": 1776,
+    "size": 38,
+    "w": 119,
+    "h": 38,
+    "score": 0.48,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1225,
+    "y": 1928,
+    "size": 37,
+    "w": 233,
+    "h": 38,
+    "score": 0.3,
+    "font": "ZQK"
+   },
+   {
+    "key": "PID",
+    "x": 1678,
+    "y": 1939,
+    "size": 39,
+    "w": 340,
+    "h": 40,
+    "score": 0.23,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1444,
+    "y": 2013,
+    "size": 38,
+    "w": 309,
+    "h": 40,
+    "score": 0.25,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1225,
+    "y": 2086,
+    "size": 36,
+    "w": 223,
+    "h": 40,
+    "score": 0.28,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "font": "ZQKfreefont-2.ttf",
+  "datefmt": "dd mm yyyy"
  },
  "Turkey Passport,tr,pt": {
   "slug": "turkey-passport",
@@ -980,11 +1758,83 @@
    }
   ],
   "art": "turkey-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1241,
+    "y": 1792,
+    "size": 44,
+    "w": 191,
+    "h": 38,
+    "score": 0.58,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Firstname",
+    "x": 1242,
+    "y": 1859,
+    "size": 38,
+    "w": 119,
+    "h": 38,
+    "score": 0.65,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Birthday",
+    "x": 1355,
+    "y": 2184,
+    "size": 18,
+    "w": 174,
+    "h": 18,
+    "score": 0.12,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1440,
+    "y": 2266,
+    "size": 31,
+    "w": 117,
+    "h": 32,
+    "score": 0.29,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1355,
+    "y": 2373,
+    "size": 17,
+    "w": 162,
+    "h": 20,
+    "score": 0.23,
+    "font": "ZQK"
+   },
+   {
+    "key": "PID",
+    "x": 2035,
+    "y": 1696,
+    "size": 33,
+    "w": 188,
+    "h": 36,
+    "score": 0.44,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Extra Infos",
+    "x": 1978,
+    "y": 1977,
+    "size": 24,
+    "w": 148,
+    "h": 20,
+    "score": 0.19,
+    "font": "Furore"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   3024,
+   3240
+  ],
+  "datefmt": "tr"
  },
  "Russian Passport,ru,pt": {
   "slug": "russian-passport",
@@ -1050,11 +1900,83 @@
    }
   ],
   "art": "russian-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "PID",
+    "x": 1881,
+    "y": 1805,
+    "size": 34,
+    "w": 196,
+    "h": 26,
+    "score": 0.19,
+    "font": "HFBUBU"
+   },
+   {
+    "key": "Lastname",
+    "x": 1295,
+    "y": 1861,
+    "size": 47,
+    "w": 209,
+    "h": 34,
+    "score": 0.42,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Firstname",
+    "x": 1418,
+    "y": 2171,
+    "size": 28,
+    "w": 85,
+    "h": 24,
+    "score": 0.32,
+    "font": "HFBUBU"
+   },
+   {
+    "key": "Birthday",
+    "x": 1392,
+    "y": 2179,
+    "size": 17,
+    "w": 110,
+    "h": 22,
+    "score": 0.24,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1447,
+    "y": 2200,
+    "size": 38,
+    "w": 285,
+    "h": 32,
+    "score": 0.19,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1346,
+    "y": 2323,
+    "size": 18,
+    "w": 115,
+    "h": 22,
+    "score": 0.33,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Expiry",
+    "x": 1295,
+    "y": 2425,
+    "size": 32,
+    "w": 204,
+    "h": 26,
+    "score": 0.19,
+    "font": "HFBUBU"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   3024,
+   3240
+  ],
+  "datefmt": "dd.mm.yyyy"
  },
  "Ukraine Passport,ua,pt": {
   "slug": "ukraine-passport",
@@ -1120,11 +2042,73 @@
    }
   ],
   "art": "ukraine-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1198,
+    "y": 1758,
+    "size": 29,
+    "w": 124,
+    "h": 22,
+    "score": 0.18,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Firstname",
+    "x": 1263,
+    "y": 1783,
+    "size": 44,
+    "w": 137,
+    "h": 34,
+    "score": 0.42,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Birthday",
+    "x": 1263,
+    "y": 1931,
+    "size": 33,
+    "w": 126,
+    "h": 36,
+    "score": 0.34,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1337,
+    "y": 2054,
+    "size": 21,
+    "w": 208,
+    "h": 18,
+    "score": 0.16,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1263,
+    "y": 2085,
+    "size": 39,
+    "w": 148,
+    "h": 36,
+    "score": 0.35,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "PID",
+    "x": 1724,
+    "y": 1620,
+    "size": 46,
+    "w": 229,
+    "h": 40,
+    "score": 0.29,
+    "font": "JP"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "ua"
  },
  "Uzbekistan Passport,uz,pt": {
   "slug": "uzbekistan-passport",
@@ -1190,11 +2174,73 @@
    }
   ],
   "art": "uzbekistan-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1304,
+    "y": 1764,
+    "size": 29,
+    "w": 125,
+    "h": 24,
+    "score": 0.27,
+    "font": "Furore"
+   },
+   {
+    "key": "Firstname",
+    "x": 1304,
+    "y": 1828,
+    "size": 22,
+    "w": 67,
+    "h": 20,
+    "score": 0.29,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1304,
+    "y": 1994,
+    "size": 17,
+    "w": 110,
+    "h": 22,
+    "score": 0.24,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1450,
+    "y": 2096,
+    "size": 20,
+    "w": 119,
+    "h": 18,
+    "score": 0.29,
+    "font": "Furore"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1304,
+    "y": 2162,
+    "size": 18,
+    "w": 115,
+    "h": 22,
+    "score": 0.28,
+    "font": "ZQK"
+   },
+   {
+    "key": "PID",
+    "x": 1783,
+    "y": 1640,
+    "size": 28,
+    "w": 154,
+    "h": 26,
+    "score": 0.2,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "dd mm yyyy"
  },
  "Taiwan Passport,tw,pt": {
   "slug": "taiwan-passport",
@@ -1260,11 +2306,73 @@
    }
   ],
   "art": "taiwan-passport.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Name",
+    "x": 905,
+    "y": 1748,
+    "size": 62,
+    "w": 116,
+    "h": 38,
+    "score": 0.1,
+    "font": "JP"
+   },
+   {
+    "key": "Nickname",
+    "x": 887,
+    "y": 1812,
+    "size": 23,
+    "w": 189,
+    "h": 32,
+    "score": 0.13,
+    "font": "Digital"
+   },
+   {
+    "key": "PID",
+    "x": 1254,
+    "y": 1862,
+    "size": 37,
+    "w": 230,
+    "h": 30,
+    "score": 0.23,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1254,
+    "y": 1936,
+    "size": 37,
+    "w": 253,
+    "h": 34,
+    "score": 0.29,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1254,
+    "y": 2033,
+    "size": 24,
+    "w": 163,
+    "h": 28,
+    "score": 0.17,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birth of place",
+    "x": 1435,
+    "y": 2008,
+    "size": 17,
+    "w": 116,
+    "h": 20,
+    "score": 0.21,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "dd MON yyyy"
  },
  "Mississippi Driver License,us-ms,dr": {
   "slug": "mississippi-driver-license",
@@ -1330,11 +2438,83 @@
    }
   ],
   "art": "mississippi-driver-license.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1232,
+    "y": 1478,
+    "size": 48,
+    "w": 213,
+    "h": 38,
+    "score": 0.38,
+    "font": "Furore"
+   },
+   {
+    "key": "Firstname",
+    "x": 1232,
+    "y": 1522,
+    "size": 39,
+    "w": 124,
+    "h": 40,
+    "score": 0.5,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Address",
+    "x": 1232,
+    "y": 1578,
+    "size": 31,
+    "w": 237,
+    "h": 34,
+    "score": 0.34,
+    "font": "ZQK"
+   },
+   {
+    "key": "Birthday",
+    "x": 1232,
+    "y": 1488,
+    "size": 28,
+    "w": 173,
+    "h": 32,
+    "score": 0.15,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1268,
+    "y": 1657,
+    "size": 34,
+    "w": 217,
+    "h": 38,
+    "score": 0.32,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "HGT",
+    "x": 1414,
+    "y": 1724,
+    "size": 23,
+    "w": 58,
+    "h": 28,
+    "score": 0.44,
+    "font": "Furore"
+   },
+   {
+    "key": "EYES",
+    "x": 1351,
+    "y": 1810,
+    "size": 45,
+    "w": 84,
+    "h": 40,
+    "score": 0.44,
+    "font": "ARIALUNI"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "mm/dd/yyyy"
  },
  "Washington Driver License,us-wa,dr": {
   "slug": "washington-driver-license",
@@ -1400,11 +2580,83 @@
    }
   ],
   "art": "washington-driver-license.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Lastname",
+    "x": 1285,
+    "y": 1307,
+    "size": 51,
+    "w": 220,
+    "h": 38,
+    "score": 0.39,
+    "font": "HFBUBU"
+   },
+   {
+    "key": "Firstname",
+    "x": 1285,
+    "y": 1355,
+    "size": 39,
+    "w": 124,
+    "h": 40,
+    "score": 0.44,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Address",
+    "x": 1285,
+    "y": 1494,
+    "size": 33,
+    "w": 247,
+    "h": 34,
+    "score": 0.24,
+    "font": "ARIAL"
+   },
+   {
+    "key": "Birthday",
+    "x": 1374,
+    "y": 1448,
+    "size": 34,
+    "w": 219,
+    "h": 40,
+    "score": 0.18,
+    "font": "ZQK"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1819,
+    "y": 1419,
+    "size": 24,
+    "w": 151,
+    "h": 26,
+    "score": 0.16,
+    "font": "ZQK"
+   },
+   {
+    "key": "HGT",
+    "x": 1388,
+    "y": 1639,
+    "size": 31,
+    "w": 79,
+    "h": 38,
+    "score": 0.35,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "EYES",
+    "x": 1775,
+    "y": 1608,
+    "size": 18,
+    "w": 35,
+    "h": 20,
+    "score": 0.39,
+    "font": "ZQK"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "mm/dd/yyyy"
  },
  "NewYork Driver License,us-ny,dr": {
   "slug": "newyork-driver-license",
@@ -1470,10 +2722,82 @@
    }
   ],
   "art": "newyork-driver-license.jpg",
-  "slots": [],
+  "slots": [
+   {
+    "key": "Firstname",
+    "x": 1202,
+    "y": 1355,
+    "size": 30,
+    "w": 94,
+    "h": 22,
+    "score": 0.26,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Lastname",
+    "x": 1318,
+    "y": 1324,
+    "size": 24,
+    "w": 105,
+    "h": 26,
+    "score": 0.2,
+    "font": "ZQK"
+   },
+   {
+    "key": "Address",
+    "x": 1191,
+    "y": 1422,
+    "size": 31,
+    "w": 234,
+    "h": 32,
+    "score": 0.46,
+    "font": "ARIAL"
+   },
+   {
+    "key": "HGT",
+    "x": 1397,
+    "y": 1589,
+    "size": 29,
+    "w": 73,
+    "h": 38,
+    "score": 0.58,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "EYES",
+    "x": 1594,
+    "y": 1602,
+    "size": 41,
+    "w": 78,
+    "h": 36,
+    "score": 0.64,
+    "font": "JP"
+   },
+   {
+    "key": "Birthday",
+    "x": 1255,
+    "y": 1640,
+    "size": 40,
+    "w": 253,
+    "h": 38,
+    "score": 0.32,
+    "font": "ARIALUNI"
+   },
+   {
+    "key": "Date of Issue",
+    "x": 1287,
+    "y": 1868,
+    "size": 40,
+    "w": 251,
+    "h": 24,
+    "score": 0.18,
+    "font": "HFBUBU"
+   }
+  ],
   "design": [
-   933,
-   1000
-  ]
+   2822,
+   3024
+  ],
+  "datefmt": "mm/dd/yyyy"
  }
 }

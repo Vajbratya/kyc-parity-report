@@ -18,6 +18,8 @@ async function init() {
     await f.load();
     document.fonts.add(f);
   } catch (e) { /* falls back to monospace */ }
+  await Promise.all(Object.keys(FONT_FILES).map(ensureFont));
+  window.__docmap = await fetch("/docmap.json").then((r) => r.json()).catch(() => ({}));
   const el = await fetch("/templates.json?v=1").then((r) => r.json());
   const sel = $("#tpl");
   sel.innerHTML = Object.entries(el)
@@ -168,6 +170,60 @@ function saturate(px, m) {
 
 const clamp = (v) => (v > 255 ? 255 : v < 0 ? 0 : v);
 
+const FONT_FILES = {
+  ZQK: "/fonts/ZQKfreefont-2.ttf",
+  HFBUBU: "/fonts/HFBUBU-B-2.ttf",
+  Furore: "/fonts/Furore-2.otf",
+  Digital: "/fonts/digital.ttf",
+};
+const FONT_STACK = {
+  ZQK: "ZQK, monospace",
+  HFBUBU: "HFBUBU, sans-serif",
+  Furore: "Furore, sans-serif",
+  Digital: "Digital, monospace",
+  ARIAL: "Arial, Helvetica, sans-serif",
+  ARIALUNI: "'Arial Unicode MS', Arial, sans-serif",
+  JP: "'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, 'Noto Sans JP', sans-serif",
+};
+const loadedFonts = {};
+function ensureFont(fam) {
+  loadedFonts[fam] = loadedFonts[fam] || (async () => {
+    const file = FONT_FILES[fam];
+    if (!file) return;
+    try {
+      const f = new FontFace(fam, "url(" + file + ")");
+      await f.load();
+      document.fonts.add(f);
+    } catch (e) { /* fallback stack */ }
+  })();
+  return loadedFonts[fam];
+}
+
+const MON = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+const TRM = ["OCA","ŞUB","MAR","NİS","MAY","HAZ","TEM","AĞU","EYL","EKİ","KAS","ARA"];
+const UAM = ["СІЧ","ЛЮТ","БЕР","КВІ","ТРА","ЧЕР","ЛИП","СЕР","ВЕР","ЖОВ","ЛИС","ГРУ"];
+function fmtDate(iso, fmt) {
+  if (!fmt || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return iso;
+  const [y, m, d] = iso.split("-").map(Number);
+  const M = MON[m - 1], M3 = M[0] + M.slice(1).toLowerCase();
+  const sw = (f) => f
+    .replace(/yyyy/g, String(y))
+    .replace(/yy/g, String(y).slice(2))
+    .replace(/MON/g, M)
+    .replace(/Mmm/g, M3)
+    .replace(/mmm/g, M3)
+    .replace(/MM/g, String(m).padStart(2, "0"))
+    .replace(/mm/g, String(m).padStart(2, "0"))
+    .replace(/dd/g, String(d).padStart(2, "0"))
+    .replace(/d(?![a-z])/g, String(d));
+  if (fmt === "tr") return String(d).padStart(2, "0") + " " + TRM[m - 1] + "/" + M + " " + y;
+  if (fmt === "ua") return String(d).padStart(2, "0") + " " + UAM[m - 1] + "/" + M + " " + String(y).slice(2);
+  if (fmt === "cj") return String(d) + "/" + String(m) + "/" + y;
+  return sw(fmt);
+}
+window.__fmtDate = fmtDate;
+const DATE_KEYS = new Set(["Birthday", "Date of Issue", "Date of Expiry"]);
+
 function drawSlots(ctx, t, v, art, dx, dy, dw, dh) {
   if (!t.slots || !t.slots.length) return;
   const sx = dw / t.design[0];
@@ -176,27 +232,39 @@ function drawSlots(ctx, t, v, art, dx, dy, dw, dh) {
   ctx.beginPath();
   ctx.rect(dx, dy, dw, dh);
   ctx.clip();
-  ctx.font = `${Math.round(12 * sy)}px ZQK, monospace`;
-  ctx.fillStyle = "#1b1b20";
-  ctx.textBaseline = "alphabetic";
+  const items = [];
   for (const slot of t.slots) {
-    const val = v[slot.key];
+    let val = v[slot.key];
     if (!val) continue;
+    if (DATE_KEYS.has(slot.key)) val = fmtDate(val, t.datefmt);
+    val = val.toUpperCase();
+    const fam = FONT_STACK[slot.font] ? slot.font : (t.font || "ZQK");
     const px = dx + slot.x * sx;
     const py = dy + slot.y * sy;
     const size = slot.size * sy;
-    const padX = 8 * sx;
-    const patchX = Math.max(dx, px - padX);
-    const patchY = Math.max(dy, py - size * 1.25);
-    const patchW = Math.min(dx + dw - patchX, Math.max(val.length * size * 0.62, 30 * sx) + padX * 2);
-    const patchH = Math.min(dy + dh - patchY, size * 1.75);
+    items.push({ val, px, py, size, stack: FONT_STACK[fam] || FONT_STACK.ZQK });
+  }
+  // pass 1: blur patches
+  for (const it of items) {
+    const padX = 14 * sx;
+    const patchX = Math.max(dx, it.px - padX);
+    const patchY = Math.max(dy, it.py - it.size * 1.3);
+    const patchW = Math.min(dx + dw - patchX, Math.max(it.val.length * it.size * 0.66, 30 * sx) + padX * 2);
+    const patchH = Math.min(dy + dh - patchY, it.size * 1.75);
     ctx.save();
-    ctx.filter = "blur(" + Math.max(1, Math.round(size * 0.09)) + "px)";
+    ctx.filter = "blur(" + Math.max(2, Math.round(it.size * 0.12)) + "px)";
     ctx.drawImage(art, (patchX - dx) / sx, (patchY - dy) / sy, patchW / sx, patchH / sy,
                   patchX, patchY, patchW, patchH);
+    ctx.fillStyle = "rgba(255,255,255,0.40)";
+    ctx.fillRect(patchX, patchY, patchW, patchH);
     ctx.restore();
-    ctx.font = Math.round(size) + "px ZQK, monospace";
-    ctx.fillText(val.toUpperCase(), px, py + size * 0.85);
+  }
+  // pass 2: texts
+  ctx.fillStyle = "#1b1b20";
+  ctx.textBaseline = "alphabetic";
+  for (const it of items) {
+    ctx.font = Math.round(it.size) + "px " + it.stack;
+    ctx.fillText(it.val, it.px, it.py + it.size * 0.85);
   }
   ctx.restore();
 }
@@ -220,6 +288,17 @@ async function generate() {
 
   try {
     const [bg, art] = await Promise.all([prepareBg(), load("/art/" + t.art)]);
+    const dm = (window.__docmap || {})[t.slug] || {};
+    let artSrc = art;
+    if (dm.doc_crop) {                       // photo-style demo: crop to the document quad
+      const [cx, cy, cw, ch] = dm.doc_crop.map((n) => Math.round(n));
+      const c2 = document.createElement("canvas");
+      c2.width = cw; c2.height = ch;
+      c2.getContext("2d").drawImage(art, cx, cy, cw, ch, 0, 0, cw, ch);
+      artSrc = c2;
+    }
+    const box = dm.photo || [0.06, 0.20, 0.29, 0.36];
+    window.__dbg = { slug: t.slug, hasDm: !!dm.photo, box, tpl: state.tpl };
     const c = document.createElement("canvas");
     c.width = OUT_W; c.height = OUT_H;
     const ctx = c.getContext("2d");
@@ -230,24 +309,30 @@ async function generate() {
 
     const dw = OUT_W, dh = OUT_H, dx = 0, dy = 0;
     ctx.drawImage(art, 0, 0, OUT_W, OUT_H);
-    drawSlots(ctx, t, v, art, dx, dy, dw, dh);
-
     if (state.photoData) {
       const ph = await load(state.photoData);
-      const pw = OUT_W * 0.29, phh = pw * 1.28;
-      const px = OUT_W * 0.055, py = OUT_H * 0.20;
+      const pw = box[2] * OUT_W, phh = box[3] * OUT_H;
+      const px = box[0] * OUT_W, py = box[1] * OUT_H;
       ctx.save();
       ctx.beginPath();
       ctx.rect(px, py, pw, phh);
       ctx.clip();
-      const s = Math.max(pw / ph.width, phh / ph.height);
-      ctx.drawImage(ph, px + (pw - ph.width * s) / 2, py + (phh - ph.height * s) / 2, ph.width * s, ph.height * s);
+      const sc = Math.max(pw / ph.width, phh / ph.height);
+      ctx.drawImage(ph, px + (pw - ph.width * sc) / 2, py + (phh - ph.height * sc) / 2, ph.width * sc, ph.height * sc);
       ctx.restore();
     }
     if (state.sigData) {
       const sig = await load(state.sigData);
-      ctx.drawImage(sig, OUT_W * 0.06, OUT_H * 0.80, OUT_W * 0.26, OUT_W * 0.086);
+      const sw = box[2] * OUT_W * 0.85, sh = sw * 0.30;
+      const sx2 = box[0] * OUT_W + box[2] * OUT_W * 1.06;
+      const sy2 = box[1] * OUT_H + box[3] * OUT_H * 0.42;
+      ctx.save();
+      ctx.globalAlpha = 0.92;
+      ctx.drawImage(sig, sx2, sy2, sw, sh);
+      ctx.restore();
     }
+
+    drawSlots(ctx, t, v, art, dx, dy, dw, dh);
 
     const temp = Number($("#temp").value);
     const exp = Number($("#exp").value);
